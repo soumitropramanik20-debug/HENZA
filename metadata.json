@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Henza - The Henna Marketplace",
+  "description": "A premium B2B and B2C marketplace for Henna artists and enthusiasts. Discover stunning designs, book top-tier artists, and showcase your artistry.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
